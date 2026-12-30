@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>HarnessHome · 业务系统入口</title>
+<style>
+  :root{--bg:#0b1220;--panel:#121c30;--panel2:#16233b;--line:#24344f;--text:#e8eefc;--muted:#93a4c3;--accent:#5b9dff;--ok:#35d07f;--warn:#f0b44c;--off:#7b8aa5}
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--text);background:radial-gradient(1100px 500px at 15% -10%,#1b2e52 0,transparent 60%),radial-gradient(900px 420px at 100% 0,#14324a 0,transparent 55%),var(--bg);min-height:100vh}
+  .wrap{max-width:1120px;margin:0 auto;padding:56px 24px 64px}
+  header .eyebrow{color:var(--accent);letter-spacing:.14em;font-size:13px;font-weight:700;text-transform:uppercase}
+  header h1{font-size:38px;line-height:1.2;margin:10px 0 8px;letter-spacing:.01em}
+  header p{color:var(--muted);margin:0;max-width:760px}
+  .meta{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+  .pill{border:1px solid var(--line);background:rgba(18,28,48,.7);border-radius:999px;padding:4px 12px;font-size:13px;color:var(--muted)}
+  .pill b{color:var(--text);font-weight:600}
+  h2{font-size:16px;margin:40px 0 14px;color:#c9d7f2;letter-spacing:.04em;display:flex;align-items:center;gap:10px}
+  h2::after{content:"";flex:1;height:1px;background:var(--line)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+  a.card,div.card{display:flex;flex-direction:column;gap:8px;padding:20px 20px 18px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(180deg,rgba(22,35,59,.92),rgba(18,28,48,.92));text-decoration:none;color:inherit;position:relative;transition:transform .15s,border-color .15s,box-shadow .15s}
+  a.card:hover{transform:translateY(-2px);border-color:#3b5b8f;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+  .card .top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .card h3{margin:0;font-size:18px;line-height:1.35}
+  .card .desc{color:var(--muted);font-size:14px;flex:1}
+  .card .url{font-size:13px;color:var(--accent);font-family:ui-monospace,SFMono-Regular,Consolas,monospace;word-break:break-all}
+  .status{font-size:12px;border-radius:999px;padding:2px 9px;border:1px solid;white-space:nowrap}
+  .s-ok{color:var(--ok);border-color:rgba(53,208,127,.35);background:rgba(53,208,127,.08)}
+  .s-warn{color:var(--warn);border-color:rgba(240,180,76,.35);background:rgba(240,180,76,.08)}
+  .s-off{color:var(--off);border-color:rgba(123,138,165,.35);background:rgba(123,138,165,.08)}
+  .card.pending{opacity:.72}
+  .note{margin-top:34px;padding:14px 16px;border:1px dashed var(--line);border-radius:12px;color:var(--muted);font-size:13px}
+  footer{margin-top:30px;color:#71819d;font-size:12.5px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">HarnessHome</div>
+    <h1>业务系统统一入口</h1>
+    <p>本机业务系统的域名入口页。点击卡片进入对应系统；各子系统按原有权限体系登录访问。</p>
+    <div class="meta">
+      <span class="pill">域名 <b>harnesshome.cn</b></span>
+      <span class="pill">入口 <b>www.harnesshome.cn</b></span>
+      <span class="pill">更新 <b>2026-12-22</b></span>
+    </div>
+  </header>
+
+  <h2>可直接访问</h2>
+  <div class="grid">
+    <a class="card" href="https://intel.harnesshome.cn" target="_blank" rel="noopener">
+      <div class="top"><h3>威胁情报分析系统</h3><span class="status s-ok">运行中</span></div>
+      <div class="desc">情报采集、结构化研判与安全态势分析工作台。</div>
+      <div class="url">intel.harnesshome.cn</div>
+    </a>
+    <a class="card" href="https://agents.harnesshome.cn" target="_blank" rel="noopener">
+      <div class="top"><h3>智能体体系看板</h3><span class="status s-ok">运行中</span></div>
+      <div class="desc">13 席智能体与节点三态实时看板。</div>
+      <div class="url">agents.harnesshome.cn</div>
+    </a>
+    <a class="card" href="https://asset.harnesshome.cn" target="_blank" rel="noopener">
+      <div class="top"><h3>资产管理系统</h3><span class="status s-ok">运行中</span></div>
+      <div class="desc">应用资产台账、域名层级与公网端口汇聚查询。</div>
+      <div class="url">asset.harnesshome.cn</div>
+    </a>
+    <a class="card" href="https://nsqs.harnesshome.cn" target="_blank" rel="noopener">
+      <div class="top"><h3>网络安全标准查询系统</h3><span class="status s-ok">静态站点</span></div>
+      <div class="desc">网络安全法律法规、标准条款检索与学习中心。</div>
+      <div class="url">nsqs.harnesshome.cn</div>
+    </a>
+    <a class="card" href="https://sop.harnesshome.cn" target="_blank" rel="noopener">
+      <div class="top"><h3>SOP-PMBOK 三版对照系统</h3><span class="status s-ok">静态站点</span></div>
+      <div class="desc">SOP 与 PMBOK 三版条款逐条对照阅读。</div>
+      <div class="url">sop.harnesshome.cn</div>
+    </a>
+    <a class="card" href="https://dispatch.harnesshome.cn" target="_blank" rel="noopener">
+      <div class="top"><h3>总调度系统 · 六系统总控台</h3><span class="status s-ok">只读快照</span></div>
+      <div class="desc">六系统统一状态快照、主线与阻断总览。</div>
+      <div class="url">dispatch.harnesshome.cn</div>
+    </a>
+    <a class="card" href="https://webcheck.harnesshome.cn" target="_blank" rel="noopener">
+      <div class="top"><h3>Web-Check 自检面板</h3><span class="status s-ok">运行中</span></div>
+      <div class="desc">站点可达性、DNS、端口与配置自检工具。</div>
+      <div class="url">webcheck.harnesshome.cn</div>
+    </a>
+  </div>
+
+  <h2>接入准备中</h2>
+  <div class="grid">
+    <div class="card pending">
+      <div class="top"><h3>任务工作台</h3><span class="status s-off">待接入</span></div>
+      <div class="desc">任务契约与工作台页面；后端运行入口恢复后开放。</div>
+      <div class="url">task.harnesshome.cn</div>
+    </div>
+    <div class="card pending">
+      <div class="top"><h3>思考复盘系统</h3><span class="status s-off">待接入</span></div>
+      <div class="desc">复盘知识工作台；后端运行入口恢复后开放。</div>
+      <div class="url">retro.harnesshome.cn</div>
+    </div>
+    <div class="card pending">
+      <div class="top"><h3>AI 建设评估 / 代码审计</h3><span class="status s-off">待接入</span></div>
+      <div class="desc">系统开发规范体检运行面；后端常驻后开放。</div>
+      <div class="url">audit.harnesshome.cn</div>
+    </div>
+  </div>
+
+  <div class="note">安全说明：入口页仅展示系统名称与链接，不承载业务数据；各业务子系统沿用管理员口令保护，未授权访问将被拒绝。搜索引擎已禁止收录。</div>
+  <footer>
+    <span>HarnessHome · harnesshome.cn</span>
+    <span>统一入口 · 请通过各系统既有账号登录</span>
+  </footer>
+</div>
+</body>
+</html>
